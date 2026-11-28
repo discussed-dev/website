@@ -3,12 +3,15 @@
 ## Design Context
 
 ### Users
+
 Primary users are developers, technical readers, founders, and other high-signal internet users who want to understand what a page is, why Discussed is useful, and whether they should trust it enough to install or eventually pay for it. They arrive with limited patience and a bias toward utility over marketing. The site should help them quickly grasp the product's value, credibility, and privacy posture without forcing them through hype-heavy persuasion patterns.
 
 ### Brand Personality
+
 Discussed should feel smart, trustworthy, and restrained. The tone should communicate calm technical confidence: sharp and credible, but never loud, salesy, or self-consciously "AI." The product helps users extract signal from online discussion, so the brand should feel like signal too: clear, composed, and useful.
 
 ### Aesthetic Direction
+
 The website should inherit the extension's visual language rather than behave like a generic SaaS landing page. Default to a light-first presentation with dark mode supported as a secondary adaptation rather than a separate equal-weight theme. Favor a restrained technical aesthetic with some editorial clarity: strong typography hierarchy, measured whitespace, compact information blocks, subtle surface treatment, and minimal but deliberate polish. Use the finalized extension brand assets as the canonical identity:
 
 - Header / landing presentation: `extension/logos/final/discussed-logo.svg`
@@ -18,6 +21,7 @@ The website should inherit the extension's visual language rather than behave li
 Visually, the brand palette should follow the finalized logo system rather than the temporary blue placeholder previously used in `website/`. Warm brand tones from the logo are allowed, but should be applied with restraint. Avoid decorative gradients, exaggerated glow effects, oversized AI-product hero art, or startup-template visual language.
 
 ### Design Principles
+
 1. Product truth over marketing theater. The page should explain real utility, privacy characteristics, and workflow value before trying to sell.
 2. Calm technical confidence. Favor clarity, precision, and credibility over excitement, novelty, or hype.
 3. Light-first brand coherence. Website decisions should align with the extension's existing light-first UI and finalized logo system, while still remaining usable in dark mode.
